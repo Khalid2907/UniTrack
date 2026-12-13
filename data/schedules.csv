@@ -1,0 +1,10 @@
+section_id,day,start_time,end_time,course_code,course_name
+21,Sunday,10:00 AM,12:00 PM,CSAI 112,Digital Logic
+21,Sunday,12:00 PM,02:00 PM,SCH 210,Social Issues
+21,Sunday,02:00 PM,04:00 PM,CSAI 112,Digital Logic
+21,Monday,04:00 PM,06:00 PM,MATH 103,Calculus for Computational Science
+21,Tuesday,12:00 PM,02:00 PM,MATH 103,Calculus for Computational Science
+21,Tuesday,02:00 PM,04:00 PM,CSAI 111,Fundamentals of Programming
+21,Wednesday,08:00 AM,10:00 AM,CSAI 252,Introduction to Computer Networks
+21,Wednesday,10:00 AM,12:00 PM,CSAI 111,Fundamentals of Programming
+21,Wednesday,02:00 PM,04:00 PM,CSAI 252,Introduction to Computer Networks
