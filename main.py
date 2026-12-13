@@ -33,4 +33,7 @@ def search_student(students, student_name, student_id):
 
 result = search_student(students, student_name_entered, student_id_entered)
 
-print(result)
+if result is None:
+    print("Student not found. Invalid name or ID.")
+else:
+    print("Verification successful!")
