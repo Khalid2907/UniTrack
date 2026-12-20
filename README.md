@@ -1,5 +1,9 @@
 # UniTrack — Student Academic Assistant
 
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Course](https://img.shields.io/badge/Course-CSAI%20101%20%2F%20CSAI%20111-informational)
+![University](https://img.shields.io/badge/University-Zewail%20City%20UST-darkgreen)
+
 UniTrack is a Python command-line application for looking up student profiles, viewing weekly section schedules, and calculating credit-weighted GPAs. It displays results in the terminal and saves them as text reports.
 
 Built for **CSAI 101 / CSAI 111 — Fundamentals of Programming and Computer Science** at the **University of Science and Technology, Zewail City**, School of Computational Sciences and Artificial Intelligence.
@@ -14,7 +18,20 @@ cd UniTrack
 python3 main.py
 ```
 
-Choose **1** and enter student ID **202614804** and full name **Dina Maher**. The report shows her profile, section 23 timetable, recorded GPA, and GPA calculated from five course grades. Choose **2** to generate reports for all 24 supplied sample requests.
+On Windows, run `py -3 main.py` from the same folder if you use the Python launcher.
+
+Choose **1** and enter student ID **202614804** and full name **Dina Maher**. The report shows her profile, section 23 timetable, recorded GPA, and GPA calculated from five course grades. The profile portion of the report looks like this.
+
+```text
+Name: Dina Maher
+University ID: 202614804
+Program: CSAI
+Year: 1
+Section: 23
+Recorded GPA: 4.00
+```
+
+Choose **2** to generate reports for all 24 supplied sample requests.
 
 ## Menu
 
@@ -44,6 +61,13 @@ Keep the files in `data/` with the same headers and column order. Use unique num
 
 Restart UniTrack after editing profiles, schedules, grades, or the grade scale. Option 2 reads `requests.csv` each time it runs.
 
+To generate a batch report just for the quick-start student, use the following contents in `data/requests.csv`.
+
+```csv
+id,name
+202614804,Dina Maher
+```
+
 ## GPA calculation
 
 The supplied scale follows the Lab 11 teaching example. It assigns 4 points to A, 3 to B, 2.7 to C, 2 to D, and 0 to F.
@@ -66,6 +90,10 @@ Run the test suite from the project folder.
 python3 -m unittest -v
 ```
 
-## Team
+## Team Members
 
-Khalid Abd Elnasser, Yassin Hussein, and Belal Ahmed.
+| Student ID | Student Name | University Email |
+| :--- | :--- | :--- |
+| `202614421` | Khalid Abd Elnasser | [s-k.hamouda21@zewailcity.edu.eg](mailto:s-k.hamouda21@zewailcity.edu.eg) |
+| `202613919` | Yassin Hussein | [s-y.ahmed19@zewailcity.edu.eg](mailto:s-y.ahmed19@zewailcity.edu.eg) |
+| `202613720` | Belal Ahmed | [s-b.sayed20@zewailcity.edu.eg](mailto:s-b.sayed20@zewailcity.edu.eg) |
