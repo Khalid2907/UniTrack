@@ -1,10 +1,109 @@
-section_id,day,start_time,end_time,course_code,course_name
-21,Sunday,10:00 AM,12:00 PM,CSAI 112,Digital Logic
-21,Sunday,12:00 PM,02:00 PM,SCH 210,Social Issues
-21,Sunday,02:00 PM,04:00 PM,CSAI 112,Digital Logic
-21,Monday,04:00 PM,06:00 PM,MATH 103,Calculus for Computational Science
-21,Tuesday,12:00 PM,02:00 PM,MATH 103,Calculus for Computational Science
-21,Tuesday,02:00 PM,04:00 PM,CSAI 111,Fundamentals of Programming
-21,Wednesday,08:00 AM,10:00 AM,CSAI 252,Introduction to Computer Networks
-21,Wednesday,10:00 AM,12:00 PM,CSAI 111,Fundamentals of Programming
-21,Wednesday,02:00 PM,04:00 PM,CSAI 252,Introduction to Computer Networks
+section,day,start,end,course,title,instructor,room
+21,Sunday,10:00,12:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+21,Sunday,12:00,14:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+21,Sunday,14:00,16:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+21,Monday,16:00,18:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+21,Tuesday,12:00,14:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+21,Tuesday,14:00,16:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+21,Wednesday,08:00,10:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+21,Wednesday,10:00,12:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+21,Wednesday,14:00,16:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+7,Sunday,08:00,10:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+7,Sunday,10:00,12:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+7,Monday,10:00,12:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+7,Monday,12:00,14:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+7,Tuesday,08:00,10:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+7,Tuesday,10:00,12:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+7,Wednesday,10:00,12:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+7,Wednesday,12:00,14:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+7,Thursday,12:00,14:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+14,Sunday,12:00,14:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A4
+14,Sunday,14:00,16:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A2
+14,Monday,08:00,10:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C2
+14,Monday,10:00,12:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C102
+14,Tuesday,10:00,12:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B2
+14,Tuesday,14:00,16:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S2
+14,Wednesday,12:00,14:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B105
+14,Thursday,08:00,10:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D202
+14,Thursday,10:00,12:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 2
+22,Sunday,08:00,10:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C2
+22,Sunday,10:00,12:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A2
+22,Monday,12:00,14:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B2
+22,Monday,14:00,16:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A4
+22,Tuesday,08:00,10:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S2
+22,Tuesday,10:00,12:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 2
+22,Wednesday,14:00,16:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C102
+22,Thursday,10:00,12:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B105
+22,Thursday,12:00,14:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D202
+23,Sunday,10:00,12:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+23,Sunday,12:00,14:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+23,Sunday,16:00,18:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+23,Monday,08:00,10:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+23,Monday,10:00,12:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+23,Monday,14:00,16:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+23,Tuesday,10:00,12:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+23,Thursday,10:00,12:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+23,Thursday,14:00,16:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+24,Sunday,08:00,10:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+24,Sunday,14:00,16:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+24,Monday,12:00,14:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+24,Monday,16:00,18:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+24,Tuesday,14:00,16:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+24,Wednesday,08:00,10:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+24,Wednesday,12:00,14:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+24,Thursday,12:00,14:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+24,Thursday,14:00,16:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+25,Sunday,08:00,10:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+25,Sunday,10:00,12:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+25,Sunday,16:00,18:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+25,Monday,08:00,10:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+25,Tuesday,08:00,10:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+25,Wednesday,10:00,12:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+25,Thursday,10:00,12:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+25,Thursday,14:00,16:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+25,Thursday,16:00,18:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+26,Sunday,08:00,10:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+26,Sunday,12:00,14:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+26,Monday,08:00,10:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+26,Monday,10:00,12:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+26,Monday,14:00,16:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+26,Monday,16:00,18:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+26,Tuesday,12:00,14:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+26,Thursday,08:00,10:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+26,Thursday,16:00,18:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+27,Sunday,12:00,14:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+27,Monday,08:00,10:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+27,Tuesday,12:00,14:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+27,Tuesday,14:00,16:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+27,Thursday,08:00,10:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+27,Thursday,10:00,12:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+27,Thursday,12:00,14:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+27,Thursday,14:00,16:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+27,Thursday,16:00,18:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+28,Sunday,08:00,10:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+28,Monday,10:00,12:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+28,Monday,16:00,18:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+28,Tuesday,10:00,12:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+28,Tuesday,12:00,14:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+28,Wednesday,12:00,14:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+28,Wednesday,16:00,18:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+28,Thursday,08:00,10:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+28,Thursday,10:00,12:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+29,Sunday,12:00,14:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+29,Tuesday,12:00,14:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+29,Tuesday,14:00,16:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+29,Tuesday,16:00,18:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+29,Wednesday,08:00,10:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+29,Wednesday,14:00,16:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+29,Thursday,08:00,10:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+29,Thursday,10:00,12:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
+29,Thursday,14:00,16:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+30,Sunday,12:00,14:00,CSAI 111,Fundamentals of Programming,Dr. Ahmed Mansour,Hall A1
+30,Sunday,14:00,16:00,SCH 210,Social Issues,Dr. Heba Fouad,Hall S1
+30,Monday,12:00,14:00,MATH 103,Calculus for Computational Science,Dr. Mona El-Sayed,Hall A3
+30,Monday,14:00,16:00,MATH 103,Calculus for Computational Science,Eng. Mostafa Hany,Room B104
+30,Tuesday,08:00,10:00,CSAI 112,Digital Logic,Eng. Nada Samy,Lab D201
+30,Tuesday,16:00,18:00,CSAI 252,Introduction to Computer Networks,Eng. Rania Khaled,Net Lab 1
+30,Wednesday,16:00,18:00,CSAI 112,Digital Logic,Dr. Sherif Nabil,Hall B1
+30,Thursday,08:00,10:00,CSAI 252,Introduction to Computer Networks,Dr. Tarek Gamal,Hall C1
+30,Thursday,16:00,18:00,CSAI 111,Fundamentals of Programming,Eng. Karim Adel,Lab C101
