@@ -1,66 +1,71 @@
-# UniTrack
+# UniTrack — Student Academic Assistant
 
-A Python console application for student academic lookups, section schedules, GPA calculations, and report generation. It uses the Python standard library only, with no external dependencies.
+UniTrack is a Python command-line application for looking up student profiles, viewing weekly section schedules, and calculating credit-weighted GPAs. It displays results in the terminal and saves them as text reports.
 
-## Run
+Built for **CSAI 101 / CSAI 111 — Fundamentals of Programming and Computer Science** at the **University of Science and Technology, Zewail City**, School of Computational Sciences and Artificial Intelligence.
 
-Open a terminal in this folder and run:
+## Quick start
+
+Clone the repository and run the application with Python 3. UniTrack uses only the Python standard library.
 
 ```sh
+git clone https://github.com/Khalid2907/UniTrack.git
+cd UniTrack
 python3 main.py
 ```
 
-On this Mac, `/opt/homebrew/bin/python3 main.py` also works: this draft does not import Tkinter.
+Choose **1** and enter student ID **202614804** and full name **Dina Maher**. The report shows her profile, section 23 timetable, recorded GPA, and GPA calculated from five course grades. Choose **2** to generate reports for all 24 supplied sample requests.
 
-## Use every menu option
+## Menu
 
-| Choice | How to use it | Saved output |
+| Option | What to enter | Saved report |
 | --- | --- | --- |
-| 1 | Type student ID and full name. Try `202614421` and `Khalid Abd Elnasser`. | `reports/student_report.txt` |
-| 2 | Put ID/name pairs in `data/requests.csv`, then choose 2. | `reports/file_reports.txt` |
-| 3 | Type a course code, credits, and letter grade for each course. Leave course code blank to finish. | `reports/keyboard_gpa.txt` |
-| 4 | Type a student's ID/name; calculate using their course rows in `data/grades.csv`. | `reports/file_gpa.txt` |
-| 0 | Exit. | None |
+| **1** · Student report | Enter a student ID and full name. | `reports/student_report.txt` |
+| **2** · Batch reports | Use the ID and name pairs in [`data/requests.csv`](data/requests.csv). | `reports/file_reports.txt` |
+| **3** · GPA from keyboard | Enter each course code, credits, and letter grade. Press Enter at an empty course-code prompt to finish. | `reports/keyboard_gpa.txt` |
+| **4** · GPA from file | Enter a student ID and full name to calculate GPA from [`data/grades.csv`](data/grades.csv). | `reports/file_gpa.txt` |
+| **0** · Exit | Close UniTrack. | — |
 
-Each generated result is printed **and** saved. Repeating an option replaces that option's previous output file. Reports include a student's profile, section timetable, recorded GPA, and GPA calculated from their listed courses. Options 3 and 4 output the GPA calculation alone.
+UniTrack creates the `reports/` folder automatically. Running an option again replaces its previous report. Student ID and name are used to match a record.
 
-All included names, schedules and GPAs are fictional examples. ID/name matching is a lookup check, not secure sign-in.
+## Data files
 
-## File input
+The demonstration dataset contains **240 student profiles**, **12 sections**, **108 scheduled meetings**, and **1,200 course grades**.
 
-| File | Exact header | Purpose |
+| File | CSV header | Contents |
 | --- | --- | --- |
-| `students.csv` | `id,name,program,year,section,recorded_gpa` | Student profiles, program, year, and stored GPA |
-| `schedules.csv` | `section,day,start,end,course,title,instructor,room` | Section meetings |
-| `grades.csv` | `id,course,credits,grade` | Course results for file-based GPA input |
-| `grade_scale.csv` | `grade,points` | Letter-to-point mapping |
-| `requests.csv` | `id,name` | File-based alternative to typing lookup parameters |
+| [`students.csv`](data/students.csv) | `id,name,program,year,section,recorded_gpa` | Profiles, section assignments, and recorded GPAs |
+| [`schedules.csv`](data/schedules.csv) | `section,day,start,end,course,title,instructor,room` | Weekly meeting times, instructors, and rooms by section |
+| [`grades.csv`](data/grades.csv) | `id,course,credits,grade` | Course grades and credits by student |
+| [`grade_scale.csv`](data/grade_scale.csv) | `grade,points` | Grade-to-point mapping |
+| [`requests.csv`](data/requests.csv) | `id,name` | Student lookups for batch reports |
 
-Keep these files inside `data/`. Preserve the header order and restart the program after changing the database files. Option 2 reads `requests.csv` each time it runs.
+Keep the files in `data/` with the same headers and column order. Use unique numeric student IDs, existing section numbers, English weekdays, and 24-hour times such as `09:00`. Each grade row must reference an existing student. Use one row per course per student, with credits greater than zero and at most six.
 
-Use 24-hour times such as `09:00` and English weekday names such as `Sunday`. Student IDs must be unique digit strings. Every student section must have at least one meeting; every grade row must reference an existing student. Course codes must be unique per student. This draft supports one set of course results per student, without terms or repeated attempts.
+Restart UniTrack after editing profiles, schedules, grades, or the grade scale. Option 2 reads `requests.csv` each time it runs.
 
-The initial grade map follows **Lab 11's teaching example**: A=4, B=3, C=2.7, D=2, F=0. It is not a verified university policy. Change `grade_scale.csv` to your instructor's approved mapping if necessary. Credits must be greater than zero and no more than six; this is a draft validation rule.
+## GPA calculation
 
-## Understand the calculation
+The supplied scale follows the Lab 11 teaching example. It assigns 4 points to A, 3 to B, 2.7 to C, 2 to D, and 0 to F.
 
-Three credits of A and four credits of B give:
+UniTrack multiplies each course’s grade points by its credits, adds the results, and divides by the total credits. For three credits of A and four credits of B, the GPA is `(3 × 4 + 4 × 3) ÷ 7 = 3.43`. With no courses, the result is `N/A`. The recorded GPA stays stored in the student profile, and the calculated GPA reflects the course grades supplied for that calculation.
 
-```text
-GPA = (3 × 4 + 4 × 3) / (3 + 4) = 24 / 7 = 3.43
+## Project structure and tests
+
+| File | Responsibility |
+| --- | --- |
+| [`main.py`](main.py) | Runs the menu and coordinates student reports and GPA calculations. |
+| [`academic.py`](academic.py) | Handles student matching, schedule sorting, data validation, and GPA calculations. |
+| [`files.py`](files.py) | Reads CSV records and saves text reports. |
+| [`tests.py`](tests.py) | Checks dataset integrity, lookups, schedules, GPA calculations, and report output. |
+| [`DESIGN.md`](DESIGN.md) | Documents the design and each function’s role. |
+
+Run the test suite from the project folder.
+
+```sh
+python3 -m unittest -v
 ```
 
-Recorded GPA is retrieved from the profile file. Calculated GPA covers only the supplied courses; it does not replace the recorded value. No courses means N/A, while all F grades produce 0.00.
+## Team
 
-## Simple build order
-
-1. Read `academic.py`: start with `normalize_name` and `find_student`.
-2. Understand `validate_course`, then calculate the weighted GPA by hand and compare with `calculate_gpa`.
-3. Read `files.py` to see how CSV records become lists of dictionaries.
-4. Follow `get_schedule` and `get_courses` to see how related rows are selected.
-5. Follow `build_report` into `print_and_save`.
-6. Read `main.py` to see how menu choices connect those functions.
-
-Use this as a learning draft; the assignment states that the team's submitted design and code must be its own. Each teammate should implement and explain their assigned functions.
-
-[DESIGN.md](DESIGN.md) documents every function's inputs, returns, task and proposed owner.
+Khalid Abd Elnasser, Yassin Hussein, and Belal Ahmed.
