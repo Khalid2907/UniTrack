@@ -73,11 +73,16 @@ def read_requests():
     return read_rows('requests.csv', ['id', 'name'])
 
 
-def print_and_save(text, filename):
-    print('\n' + text)
+def save_report(text, filename):
     folder = FOLDER / 'reports'
     folder.mkdir(exist_ok=True)
     path = folder / filename
     with open(path, 'w', encoding='utf-8') as file:
         file.write(text + '\n')
+    return path
+
+
+def print_and_save(text, filename):
+    print('\n' + text)
+    path = save_report(text, filename)
     print('\nReport saved to:', path)

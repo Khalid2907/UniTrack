@@ -4,7 +4,7 @@
 ![Course](https://img.shields.io/badge/Course-CSAI%20101%20%2F%20CSAI%20111-informational)
 ![University](https://img.shields.io/badge/University-Zewail%20City%20UST-darkgreen)
 
-UniTrack is a Python command-line application for looking up student profiles, viewing weekly section schedules, and calculating credit-weighted GPAs. It displays results in the terminal and saves them as text reports.
+UniTrack is a Python application for looking up student profiles, viewing weekly section schedules, and calculating credit-weighted GPAs. Use the desktop window or the terminal menu to view results and save text reports.
 
 Built for **CSAI 101 / CSAI 111 — Fundamentals of Programming and Computer Science** at the **University of Science and Technology, Zewail City**, School of Computational Sciences and Artificial Intelligence.
 
@@ -32,6 +32,16 @@ Recorded GPA: 4.00
 ```
 
 Choose **2** to generate reports for all 24 supplied sample requests.
+
+## Desktop GUI
+
+Run `python3 gui.py` from the project folder. On Windows with the Python launcher, use `py -3 gui.py`. The desktop window requires a Python installation with Tkinter support.
+
+- Enter an ID and full name, then click **Student report** or **GPA from file**.
+- Click **Batch reports** to run the lookups in `data/requests.csv`.
+- To calculate GPA manually, enter one course per line in the format `CSAI 111, 3, A`, then click **Calculate GPA**.
+
+Results appear in the **Report** pane and are saved to the same files listed below.
 
 ## Menu
 
@@ -79,6 +89,7 @@ UniTrack multiplies each course’s grade points by its credits, adds the result
 | File | Responsibility |
 | --- | --- |
 | [`main.py`](main.py) | Runs the menu and coordinates student reports and GPA calculations. |
+| [`gui.py`](gui.py) | Provides the desktop window for lookups, GPA calculations, and reports. |
 | [`academic.py`](academic.py) | Handles student matching, schedule sorting, data validation, and GPA calculations. |
 | [`files.py`](files.py) | Reads CSV records and saves text reports. |
 | [`tests.py`](tests.py) | Checks dataset integrity, lookups, schedules, GPA calculations, and report output. |

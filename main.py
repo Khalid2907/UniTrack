@@ -59,6 +59,14 @@ def file_lookup(students, schedule, grades, scale):
     return '\n\n'.join(reports)
 
 
+def student_gpa_report(students, grades, scale, sid, name):
+    student = find_student(students, sid, name)
+    if student is None:
+        return 'No matching student. Check both ID and full name.'
+    courses = get_courses(grades, student['id'], scale)
+    return format_calculation(courses, scale)
+
+
 def run_choice(choice, students, schedule, grades, scale):
     if choice == '1':
         sid, name = ask_student_details()
@@ -73,12 +81,7 @@ def run_choice(choice, students, schedule, grades, scale):
         filename = 'keyboard_gpa.txt'
     elif choice == '4':
         sid, name = ask_student_details()
-        student = find_student(students, sid, name)
-        if student is None:
-            text = 'No matching student. Check both ID and full name.'
-        else:
-            courses = get_courses(grades, student['id'], scale)
-            text = format_calculation(courses, scale)
+        text = student_gpa_report(students, grades, scale, sid, name)
         filename = 'file_gpa.txt'
     else:
         print('Please choose 0, 1, 2, 3, or 4.')
@@ -86,13 +89,18 @@ def run_choice(choice, students, schedule, grades, scale):
     print_and_save(text, filename)
 
 
+def load_database():
+    students = read_students()
+    schedule = read_schedule()
+    grades = read_grades()
+    scale = read_scale()
+    validate_database(students, schedule, grades, scale)
+    return students, schedule, grades, scale
+
+
 def main():
     try:
-        students = read_students()
-        schedule = read_schedule()
-        grades = read_grades()
-        scale = read_scale()
-        validate_database(students, schedule, grades, scale)
+        students, schedule, grades, scale = load_database()
     except (OSError, ValueError, csv.Error, UnicodeError) as error:
         print('Cannot load data:', error)
         return

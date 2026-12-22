@@ -19,7 +19,7 @@ Source: `/Users/khalid/Computer Science /final_project .docx`, Requirements, Pro
 | Functions with focused tasks | Separate file, academic, and interface modules |
 | At least 5 × N functions | Three-person team requires 15; this draft has 26 |
 | At least 75 × N code lines | Three-person team requires 225; this draft has 275, conservatively excluding comments, blank lines and standalone docstrings |
-| GUI optional | Omitted to keep the implementation simple |
+| GUI optional | `gui.py` provides a Tkinter window that uses the same data and report functions as the console menu |
 | README/user manual | `README.md` explains every menu option; the table below covers every function |
 | Proposal's minimum features | Profile lookup, section schedule details, recorded/calculated GPA, report output |
 
